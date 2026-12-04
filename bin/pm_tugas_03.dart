@@ -53,7 +53,9 @@ int validasiSks(String input) {
 String validasiNilai(String input) {
   final valid = ['A', 'B', 'C', 'D', 'E'];
   if (!valid.contains(input)) {
-    throw FormatException('Nilai huruf harus berupa A, B, C, D, atau E, bukan "$input".');
+    throw FormatException(
+      'Nilai huruf harus berupa A, B, C, D, atau E, bukan "$input".',
+    );
   }
   return input;
 }
@@ -105,7 +107,9 @@ void cetakKhs(List<MataKuliah> data, {bool urutkan = false}) {
   print('Mata Kuliah               SKS  Nilai');
   print('----------------------------------------');
   for (final mk in listTampil) {
-    print('${mk.nama.padRight(25)} ${mk.sks.toString().padRight(4)} ${mk.nilai}');
+    print(
+      '${mk.nama.padRight(25)} ${mk.sks.toString().padRight(4)} ${mk.nilai}',
+    );
   }
   print('----------------------------------------');
 
